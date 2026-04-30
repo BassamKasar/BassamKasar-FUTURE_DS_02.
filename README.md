@@ -1,4 +1,5 @@
 🏋️ Gym Customer Retention & Churn Analysis
+
 📌 Project Overview
 This project focuses on identifying why customers leave "Model Fitness" and providing data-driven strategies to improve retention. By analyzing member behavior, demographics, and plan types, I identified key churn predictors to help management intervene before a member cancels.
 
